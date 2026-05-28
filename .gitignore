@@ -1,0 +1,46 @@
+# dependencies
+node_modules/
+
+# expo
+.expo/
+dist/
+web-build/
+
+# native
+*.orig.*
+*.jks
+*.p8
+*.p12
+*.key
+*.mobileprovision
+
+# debug
+npm-debug.*
+yarn-debug.*
+yarn-error.*
+
+# macOS
+.DS_Store
+
+# environment variables
+.env
+.env.*
+
+# logs
+logs
+*.log
+
+# TypeScript
+*.tsbuildinfo
+
+# Android
+android/
+
+# iOS
+ios/
+
+# VS Code
+.vscode/
+
+# Expo cache
+.expo-shared/
